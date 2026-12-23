@@ -1,3 +1,7 @@
+mod input;
+use input::user_input;
+
 fn main() {
-    println!("Hello from elenktis!");
+    let input: String = user_input();
+    dbg!(input);
 }
